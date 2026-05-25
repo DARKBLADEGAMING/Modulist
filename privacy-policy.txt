@@ -1,0 +1,19 @@
+PRIVACY POLICY
+Last updated: May 2026
+
+This application is a personal Pinterest scheduling tool used for managing and automating Pinterest pin uploads.
+
+DATA COLLECTION
+This app does not collect, store, or share any personal data from users. No analytics, tracking, or third-party data sharing occurs.
+
+PINTEREST API
+This app uses the Pinterest API solely to create and manage pins on behalf of the authenticated user. No Pinterest user data is stored outside of the user's own device.
+
+COOKIES
+This app does not use cookies.
+
+THIRD PARTIES
+This app does not share any data with third parties.
+
+CONTACT
+This app is for personal use only. For any questions, contact the app owner directly.
